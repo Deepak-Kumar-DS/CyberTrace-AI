@@ -1,0 +1,11 @@
+timestamp,source_ip,destination_ip,username,event,status,message
+2026-12-02T08:10:00Z,198.51.100.24,10.0.0.12,alex,login,failed,Invalid password
+2026-12-02T08:10:08Z,198.51.100.24,10.0.0.12,alex,login,failed,Invalid password
+2026-12-02T08:10:14Z,198.51.100.24,10.0.0.12,alex,login,failed,Invalid password
+2026-12-02T08:10:20Z,198.51.100.24,10.0.0.12,alex,login,failed,Invalid password
+2026-12-02T08:10:26Z,198.51.100.24,10.0.0.12,alex,login,failed,Invalid password
+2026-12-02T08:10:33Z,198.51.100.24,10.0.0.12,alex,login,success,Login successful
+2026-12-02T08:15:00Z,10.0.0.5,10.0.0.12,root,privilege,success,Sudo privilege granted
+2026-12-02T08:20:00Z,192.168.1.10,10.0.0.12,service,firewall,blocked,Firewall blocked outbound connection
+2026-12-02T08:25:00Z,10.0.0.8,10.0.0.12,scanner,system,info,Daily health check completed
+2026-12-02T08:30:00Z,203.0.113.77,10.0.0.12,unknown,malware,alert,Ransomware indicator detected by endpoint agent
